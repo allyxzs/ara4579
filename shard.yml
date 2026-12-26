@@ -1,0 +1,10 @@
+name: ara4579
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Escape Room Curator — home escape room curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4579, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4579:
+    main: src/main.cr
